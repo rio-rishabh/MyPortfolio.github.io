@@ -53,7 +53,7 @@ export const profile: Profile = {
     'I’m actively looking for full-time opportunities where I can contribute and keep growing.',
   ],
   email: 'sharma.rishabh@northeastern.edu',
-  resume: asset('resume.pdf'),
+  resume: asset('Rishabh_Sharma_Resume.pdf'),
   links: [
     { label: 'GitHub', href: 'https://github.com/rio-rishabh' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/rishabhsharma7942/' },
