@@ -17,7 +17,7 @@ export function Nav({ theme, onToggleTheme }: { theme: 'light' | 'dark'; onToggl
     <header className="pointer-events-none fixed inset-x-0 top-3 z-40 px-3 sm:px-6">
       <div className={`pointer-events-auto mx-auto max-w-6xl overflow-hidden rounded-[28px] ${open ? 'glass-strong' : 'glass glass-nav'}`}>
         <nav aria-label="Main" className="flex h-13 items-center justify-between px-5">
-          <a href="#top" className="font-display text-sm font-bold" onClick={() => setOpen(false)}>
+          <a href="#top" className="font-display text-sm font-semibold" onClick={() => setOpen(false)}>
             {profile.name}
           </a>
           <ul className="hidden items-center gap-2 md:flex">

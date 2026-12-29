@@ -1,36 +1,34 @@
-@import '@fontsource-variable/inter';
-@import '@fontsource-variable/plus-jakarta-sans';
 @import 'tailwindcss';
 
 @custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
 
 @theme {
-  --font-sans: 'Inter Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-display: 'Plus Jakarta Sans Variable', 'Inter Variable', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 
 :root {
-  --ink: #12141a;
-  --muted: #4f5563;
-  --bg: #e9edf6;
+  --ink: #10131a;
+  --muted: #3f4656;
+  --bg: #dfe6f5;
   --surface: #f8f9fc;
-  --soft: rgb(255 255 255 / 0.4);
-  --glass: rgb(255 255 255 / 0.28);
-  --glass-strong: rgb(248 249 253 / 0.7);
-  --glass-nav: rgb(248 249 253 / 0.5);
-  --glass-edge: rgb(255 255 255 / 0.55);
-  --glass-shine: rgb(255 255 255 / 0.95);
-  --glass-rim: rgb(255 255 255 / 0.25);
-  --glass-shadow: rgb(30 41 80 / 0.16);
-  --glass-glow: rgb(255 255 255 / 0.7);
-  --chip: rgb(255 255 255 / 0.45);
-  --line: rgb(20 22 28 / 0.1);
-  --accent: #0071e3;
+  --soft: rgb(255 255 255 / 0.35);
+  --glass: rgb(255 255 255 / 0.18);
+  --glass-strong: rgb(250 251 255 / 0.58);
+  --glass-nav: rgb(250 251 255 / 0.35);
+  --glass-edge: rgb(255 255 255 / 0.7);
+  --glass-shine: rgb(255 255 255 / 1);
+  --glass-rim: rgb(255 255 255 / 0.35);
+  --glass-shadow: rgb(30 41 90 / 0.22);
+  --glass-glow: rgb(255 255 255 / 0.65);
+  --chip: rgb(255 255 255 / 0.32);
+  --line: rgb(20 22 28 / 0.12);
+  --accent: #0066d6;
   --accent-hover: #0077ed;
-  --orb-1: rgb(90 170 255 / 0.6);
-  --orb-2: rgb(175 130 255 / 0.5);
-  --orb-3: rgb(80 210 200 / 0.45);
-  --orb-4: rgb(255 165 120 / 0.4);
+  --orb-1: rgb(70 150 255 / 0.7);
+  --orb-2: rgb(160 110 255 / 0.6);
+  --orb-3: rgb(50 200 190 / 0.55);
+  --orb-4: rgb(255 145 100 / 0.5);
   color-scheme: light;
 }
 
@@ -70,7 +68,8 @@ body {
   font-family: var(--font-sans);
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
-  letter-spacing: -0.011em;
+  letter-spacing: -0.016em;
+  font-optical-sizing: auto;
   transition: color 0.4s ease;
 }
 
@@ -107,7 +106,7 @@ body::after {
   h2,
   h3 {
     font-family: var(--font-display);
-    letter-spacing: -0.03em;
+    letter-spacing: -0.022em;
   }
 }
 
@@ -288,11 +287,60 @@ body::after {
   display: none;
 }
 
+[data-theme='light'] :is(.glass, .tile) {
+  background:
+    linear-gradient(150deg, rgb(255 255 255 / 0.55), rgb(255 255 255 / 0.05) 35%, rgb(255 255 255 / 0) 65%, rgb(255 255 255 / 0.3)),
+    var(--glass);
+  box-shadow:
+    inset 0 1.5px 1px #fff,
+    inset 1.5px 0 1px rgb(255 255 255 / 0.6),
+    inset 0 -1.5px 2px rgb(255 255 255 / 0.7),
+    inset 0 0 28px rgb(255 255 255 / 0.35),
+    0 0 0 0.5px rgb(30 41 90 / 0.12),
+    0 2px 6px rgb(30 41 90 / 0.08),
+    0 20px 50px -20px var(--glass-shadow);
+  backdrop-filter: saturate(200%) blur(14px) brightness(1.08);
+  -webkit-backdrop-filter: saturate(200%) blur(14px) brightness(1.08);
+}
+
+[data-theme='light'] .glass::before,
+[data-theme='light'] .tile::before {
+  padding: 1.5px;
+}
+
+[data-theme='light'] .glass-nav {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.6), rgb(255 255 255 / 0.1) 70%), var(--glass-nav);
+  backdrop-filter: saturate(200%) blur(20px) brightness(1.08);
+  -webkit-backdrop-filter: saturate(200%) blur(20px) brightness(1.08);
+}
+
+[data-theme='light'] :is(.chip, .pill-secondary, .glass-input, .glass-strong) {
+  box-shadow:
+    inset 0 1px 1px #fff,
+    inset 0 -1px 1px rgb(255 255 255 / 0.6),
+    0 0 0 0.5px rgb(30 41 90 / 0.14),
+    0 6px 18px -8px var(--glass-shadow);
+}
+
+[data-theme='light'] .chip {
+  backdrop-filter: saturate(180%) blur(10px);
+  -webkit-backdrop-filter: saturate(180%) blur(10px);
+}
+
+[data-theme='light'] .glass-strong {
+  box-shadow:
+    inset 0 1.5px 1px #fff,
+    inset 0 0 30px rgb(255 255 255 / 0.4),
+    0 0 0 0.5px rgb(30 41 90 / 0.14),
+    0 30px 80px -20px rgb(30 41 90 / 0.35);
+}
+
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .glass,
   .tile,
   .glass-strong,
-  .glass-input {
+  .glass-input,
+  [data-theme='light'] :is(.glass, .tile, .glass-nav) {
     background: var(--surface);
   }
 }

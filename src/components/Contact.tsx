@@ -19,7 +19,7 @@ export function Contact() {
     <section id="contact" className="page py-16 text-center sm:py-24">
       <Reveal className="tile px-6 py-16 sm:px-12 sm:py-24">
         <div className="mx-auto max-w-3xl">
-          <h2 className="text-4xl font-bold tracking-tight sm:text-6xl">Let’s build something together.</h2>
+          <h2 className="text-4xl font-semibold tracking-tight sm:text-6xl">Let’s build something together.</h2>
           <p className="mx-auto mt-5 max-w-xl text-lg text-[var(--muted)] sm:text-xl">
             I’m open to full-time opportunities. Reach out and I’ll get back to you.
           </p>

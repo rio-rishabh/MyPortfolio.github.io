@@ -20,7 +20,7 @@ export function ScrollStatement() {
   const ref = useRef<HTMLElement>(null)
   const reduced = useReducedMotion()
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start center', 'end end'] })
-  const textClass = 'mx-auto max-w-5xl font-display text-3xl leading-[1.2] font-bold tracking-tight sm:text-5xl lg:text-6xl'
+  const textClass = 'mx-auto max-w-5xl font-display text-3xl leading-[1.2] font-semibold tracking-tight sm:text-5xl lg:text-6xl'
 
   if (reduced) {
     return (

@@ -21,7 +21,7 @@ export function Reveal({ children, delay = 0, className }: { children: ReactNode
 export function SectionTitle({ title, subtitle }: { title: string; subtitle?: string }) {
   return (
     <Reveal className="mb-8 sm:mb-10">
-      <h2 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+      <h2 className="text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">
         {title} {subtitle && <span className="text-[var(--muted)]">{subtitle}</span>}
       </h2>
     </Reveal>

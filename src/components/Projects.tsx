@@ -186,7 +186,7 @@ export function Projects() {
                 >
                   <div className="p-7 pb-5">
                     <p className="text-xs font-semibold text-[var(--muted)]">{project.category}</p>
-                    <h3 className="mt-2 text-2xl font-bold tracking-tight">{project.name}</h3>
+                    <h3 className="mt-2 text-2xl font-semibold tracking-tight">{project.name}</h3>
                     <p className="mt-1 text-[var(--muted)]">{project.summary}</p>
                   </div>
                   <div className="mt-auto overflow-hidden px-7 pb-7">

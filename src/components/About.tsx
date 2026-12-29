@@ -8,7 +8,7 @@ export function About() {
       <div className="grid gap-4 md:grid-cols-3">
         <Reveal className="tile space-y-4 p-8 md:col-span-2 sm:p-10">
           {profile.about.map((paragraph, index) => (
-            <p key={paragraph} className={index === 0 ? 'font-display text-2xl leading-snug font-bold tracking-tight' : 'text-lg text-[var(--muted)]'}>
+            <p key={paragraph} className={index === 0 ? 'font-display text-2xl leading-snug font-semibold tracking-tight' : 'text-lg text-[var(--muted)]'}>
               {paragraph}
             </p>
           ))}

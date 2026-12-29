@@ -45,7 +45,7 @@ export function Hero() {
             {profile.role} · {profile.location}
           </motion.p>
           <motion.h1
-            className="text-5xl leading-[1.05] font-bold tracking-[-0.045em] sm:text-7xl lg:text-8xl"
+            className="text-5xl leading-[1.05] font-semibold tracking-[-0.03em] sm:text-7xl lg:text-8xl"
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.1, ease }}
@@ -103,7 +103,7 @@ export function Hero() {
             </ul>
           </InfoCard>
           <InfoCard label="Looking for" index={2}>
-            <p className="font-display text-2xl leading-tight font-bold tracking-tight">{lookingFor.title}</p>
+            <p className="font-display text-2xl leading-tight font-semibold tracking-tight">{lookingFor.title}</p>
             <p className="mt-3 text-[var(--muted)]">{lookingFor.detail}</p>
             <a href="#contact" className="mt-4 inline-block font-medium text-[var(--accent)] hover:underline">
               Let’s talk ›
